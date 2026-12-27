@@ -109,6 +109,7 @@ A personal project exploring modern application development.
 
 <img width="49%" src="./profile/stats.svg" alt="GitHub Stats" />
 <img width="49%" src="./profile/top-langs.svg" alt="Top Languages" />
+<img width="70%" src="https://streak-stats.demolab.com?user=AbhiMane07012000&theme=tokyonight&hide_border=true" />
 
 </div>
 
